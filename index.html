@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonFlyer — Promote your Business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/assets/css/home.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">
+      <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="16" cy="16" r="14" stroke="#fff" stroke-width="2"/>
+        <path d="M10 22 L16 8 L22 22 M12.5 17 h7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span>neonflyer<span class="logo-dot">.com</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#features">What we do</a></li>
+      <li><a href="#signup" class="nav-btn-ghost">Sign Up</a></li>
+      <li><a href="#post" class="nav-btn-solid">Create Posting</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Advertising &amp; Sponsorship</p>
+      <h1 class="hero-heading">Promote<br />your Business</h1>
+      <p class="hero-sub">Search listings of advertising streams and sponsorship opportunities available in your area.</p>
+      <div class="hero-search">
+        <input type="text" placeholder="Search your target location" class="search-input" id="searchInput" />
+        <button class="search-btn" id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="hero-figure">
+        <svg viewBox="0 0 280 400" xmlns="http://www.w3.org/2000/svg" class="astronaut-svg">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#c084fc" stop-opacity="0.6"/>
+              <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="suit" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e2e8f0"/>
+              <stop offset="100%" stop-color="#94a3b8"/>
+            </linearGradient>
+            <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f97316"/>
+              <stop offset="100%" stop-color="#dc2626"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="140" cy="200" rx="100" ry="120" fill="url(#glow)"/>
+          <circle cx="200" cy="80" r="30" fill="#f8fafc" opacity="0.9"/>
+          <ellipse cx="200" cy="80" rx="25" ry="22" fill="#e0f2fe"/>
+          <circle cx="200" cy="80" r="14" fill="#0284c7" opacity="0.7"/>
+          <rect x="162" y="108" width="76" height="90" rx="12" fill="url(#suit)"/>
+          <rect x="172" y="125" width="56" height="40" rx="6" fill="#cbd5e1"/>
+          <rect x="174" y="127" width="52" height="36" rx="5" fill="#1e40af" opacity="0.6"/>
+          <rect x="176" y="129" width="20" height="6" rx="3" fill="#60a5fa" opacity="0.9"/>
+          <rect x="199" y="129" width="6" height="6" rx="3" fill="#f97316" opacity="0.9"/>
+          <rect x="208" y="129" width="15" height="6" rx="3" fill="#34d399" opacity="0.9"/>
+          <rect x="136" y="112" width="28" height="70" rx="12" fill="url(#suit)"/>
+          <rect x="236" y="112" width="28" height="70" rx="12" fill="url(#suit)"/>
+          <rect x="130" y="175" width="40" height="12" rx="6" fill="url(#accent)"/>
+          <rect x="232" y="175" width="40" height="12" rx="6" fill="url(#accent)"/>
+          <rect x="160" y="195" width="34" height="80" rx="10" fill="url(#suit)"/>
+          <rect x="206" y="195" width="34" height="80" rx="10" fill="url(#suit)"/>
+          <ellipse cx="172" cy="278" rx="20" ry="10" fill="#475569"/>
+          <ellipse cx="218" cy="278" rx="20" ry="10" fill="#475569"/>
+          <circle cx="245" cy="55" r="18" fill="#fef9c3" opacity="0.9"/>
+          <circle cx="245" cy="55" r="12" fill="#fde047" opacity="0.8"/>
+          <circle cx="245" cy="55" r="6" fill="#facc15"/>
+          <line x1="245" y1="30" x2="245" y2="20" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+          <line x1="245" y1="80" x2="245" y2="90" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+          <line x1="220" y1="55" x2="210" y2="55" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+          <line x1="270" y1="55" x2="280" y2="55" stroke="#fde047" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="60" cy="150" r="6" fill="#a78bfa" opacity="0.7"/>
+          <circle cx="90" cy="100" r="3" fill="#c4b5fd" opacity="0.5"/>
+          <circle cx="40" cy="220" r="4" fill="#818cf8" opacity="0.6"/>
+          <circle cx="250" cy="160" r="3" fill="#e879f9" opacity="0.5"/>
+          <circle cx="230" cy="250" r="5" fill="#f0abfc" opacity="0.4"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wave-divider">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 C240,120 480,0 720,60 C960,120 1200,0 1440,60 L1440,120 L0,120 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <section class="features" id="features">
+    <p class="features-tagline">Steps away from finding your glow!</p>
+    <div class="features-grid">
+      <div class="feature-card" data-index="0">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" stroke="#6d28d9" stroke-width="1.5"/>
+            <path d="M24 14 v6 M24 28 v2 M18 20 h12 M16 30 h16" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="24" cy="18" r="4" stroke="#6d28d9" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Create an account</h3>
+        <p class="feature-desc">Sign up in seconds and gain instant access to thousands of advertising channels.</p>
+      </div>
+      <div class="feature-card" data-index="1">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" stroke="#6d28d9" stroke-width="1.5"/>
+            <rect x="13" y="16" width="22" height="16" rx="3" stroke="#6d28d9" stroke-width="1.5"/>
+            <path d="M18 24 h5 M18 28 h8" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="30" cy="22" r="3" stroke="#6d28d9" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Search your area</h3>
+        <p class="feature-desc">Browse hyper-local listings matched to your target audience and region.</p>
+      </div>
+      <div class="feature-card" data-index="2">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" stroke="#6d28d9" stroke-width="1.5"/>
+            <circle cx="24" cy="20" r="5" stroke="#6d28d9" stroke-width="1.5"/>
+            <circle cx="14" cy="22" r="4" stroke="#6d28d9" stroke-width="1.5"/>
+            <circle cx="34" cy="22" r="4" stroke="#6d28d9" stroke-width="1.5"/>
+            <path d="M10 34 c0-5 4-7 8-7 M30 27 c4 0 8 2 8 7 M16 34 c0-5 3.5-7 8-7 s8 2 8 7" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Connect with Users</h3>
+        <p class="feature-desc">Reach verified partners and advertisers who align with your brand values.</p>
+      </div>
+      <div class="feature-card" data-index="3">
+        <div class="feature-icon-wrap">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="24" cy="24" r="22" stroke="#6d28d9" stroke-width="1.5"/>
+            <path d="M24 34 V20 M24 20 l-3-3 M24 20 l3-3" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 30 Q16 26 18 22 M30 30 Q32 26 30 22" stroke="#6d28d9" stroke-width="1.5" stroke-linecap="round"/>
+            <ellipse cx="24" cy="34" rx="5" ry="2" stroke="#6d28d9" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Launch Campaign</h3>
+        <p class="feature-desc">Go live with your marketing campaign and track performance in real time.</p>
+      </div>
+    </div>
+    <p class="features-bottom-text">We exist to take the legwork out of choosing how to deliver your message.</p>
+  </section>
+
+  <section class="browse-section">
+    <h2 class="browse-heading">Browse our many categorized<br />and detailed promotional avenues.</h2>
+    <div class="category-grid">
+      <div class="category-card">
+        <div class="cat-icon">📍</div>
+        <span>Local Billboards</span>
+      </div>
+      <div class="category-card">
+        <div class="cat-icon">📻</div>
+        <span>Radio Spots</span>
+      </div>
+      <div class="category-card">
+        <div class="cat-icon">📱</div>
+        <span>Social Media</span>
+      </div>
+      <div class="category-card">
+        <div class="cat-icon">🎙️</div>
+        <span>Podcast Ads</span>
+      </div>
+      <div class="category-card">
+        <div class="cat-icon">📺</div>
+        <span>TV Commercials</span>
+      </div>
+      <div class="category-card">
+        <div class="cat-icon">✉️</div>
+        <span>Email Campaigns</span>
+      </div>
+    </div>
+    <a href="#" class="browse-cta">Explore All Categories</a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-footer">
+          <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="#a78bfa" stroke-width="2"/>
+            <path d="M10 22 L16 8 L22 22 M12.5 17 h7" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>neonflyer<span class="logo-dot">.com</span></span>
+        </a>
+        <p class="footer-tagline">Connecting businesses with the right audience, every time.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">What we do</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Create Posting</a></li>
+            <li><a href="#">Browse Listings</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NeonFlyer.com — All rights reserved.</p>
+      <p>Made with ✦ for ambitious brands.</p>
+    </div>
+  </footer>
+
+  <script src="src/assets/js/home.js"></script>
+</body>
+</html>
