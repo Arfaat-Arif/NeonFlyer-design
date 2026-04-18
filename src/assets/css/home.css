@@ -695,3 +695,79 @@ ul {
     font-size: 2.4rem;
   }
 }
+/* --- New Dynamic Utilities --- */
+
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--purple-light);
+  z-index: 200;
+  width: 0%;
+  transition: width 0.1s ease-out;
+}
+
+.reveal-init {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.shake {
+  animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.loader {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Base Hover Overrides for dynamic feel */
+.hero-figure {
+  transition: transform 0.1s ease-out;
+}
+
+.orb {
+  transition: transform 0.15s ease-out;
+}
+
+/* Smooth Category Card transitions */
+.category-card {
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              box-shadow 0.3s ease, 
+              border-color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: flex; /* Always display but use transform for hiding */
+    transform: translateX(100%);
+    pointer-events: none;
+  }
+  
+  .nav-links.open {
+    transform: translateX(0);
+    pointer-events: all;
+  }
+}
